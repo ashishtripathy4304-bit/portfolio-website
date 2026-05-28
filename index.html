@@ -4,44 +4,104 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Ashish Portfolio</title>
-  <link rel="stylesheet" href="style.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
 </head>
 <body>
 
+  <!-- Theme Toggle -->
+  <button id="theme-toggle">🌙</button>
+
+  <!-- Header -->
   <header>
-    <h1>Ashish Tripathy</h1>
-    <p>Software Engineering Intern</p>
+    <h1 class="fade-in">Ashish Tripathy</h1>
+    <p class="slide-up">Software Engineering Intern</p>
+
+    <div class="social-links">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fas fa-envelope"></i></a>
+    </div>
   </header>
 
-  <section class="about">
+  <!-- About -->
+  <section class="about hidden">
     <h2>About Me</h2>
     <p>
-      Passionate developer learning full-stack development and software engineering.
+      Passionate full-stack developer learning modern software engineering.
     </p>
   </section>
 
-  <section class="skills">
+  <!-- Skills -->
+  <section class="skills hidden">
     <h2>Skills</h2>
-    <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-      <li>Git & GitHub</li>
-    </ul>
+
+    <div class="skill-card">HTML</div>
+    <div class="skill-card">CSS</div>
+    <div class="skill-card">JavaScript</div>
+    <div class="skill-card">React</div>
+    <div class="skill-card">Git & GitHub</div>
   </section>
 
-  <section class="projects">
+  <!-- Projects -->
+  <section class="projects hidden">
     <h2>Projects</h2>
-    <div class="card">
-      <h3>Portfolio Website</h3>
-      <p>Responsive personal portfolio website.</p>
+
+    <div class="project-container">
+
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>Responsive portfolio website.</p>
+
+        <div class="buttons">
+          <a href="#">Live</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Task Manager</h3>
+        <p>Full-stack task management app.</p>
+
+        <div class="buttons">
+          <a href="#">Live</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Weather App</h3>
+        <p>Real-time weather dashboard.</p>
+
+        <div class="buttons">
+          <a href="#">Live</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+
     </div>
   </section>
 
+  <!-- Contact -->
+  <section class="contact hidden">
+    <h2>Contact</h2>
+
+    <p>Email: ashish@example.com</p>
+  </section>
+
+  <!-- Footer -->
   <footer>
     <p>© 2026 Ashish Tripathy</p>
   </footer>
 
   <script src="script.js"></script>
+
 </body>
 </html>
